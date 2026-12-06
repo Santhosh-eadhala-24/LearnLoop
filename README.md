@@ -1,6 +1,6 @@
 # LearnLoop
 
-Live demo: https://learn-loop-livid.vercel.app/progress
+Live demo: https://learn-loop-livid.vercel.app
 
 An online learning platform built with React. Browse courses, watch lessons, take quizzes and track progress. Frontend only, no backend.
 
